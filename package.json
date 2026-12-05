@@ -97,5 +97,5 @@
     "openlens",
     "freelens"
   ],
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
